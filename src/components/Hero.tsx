@@ -43,7 +43,7 @@ export const Hero: React.FC<HeroProps> = ({
               <span>Government Recognized State Body</span>
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#450a0a] text-[#fef08a] border border-[#facc15]/40 text-xs font-bold uppercase tracking-widest rounded">
-              <span>3% Sports Quota Sanctioned</span>
+              <span>Sports Quota Sanctioned</span>
             </span>
           </div>
 
@@ -60,8 +60,8 @@ export const Hero: React.FC<HeroProps> = ({
           {/* Description */}
           <p className="text-sm sm:text-base text-[#fefce8]/90 leading-relaxed max-w-2xl">
             {currentLang === 'ta'
-              ? 'தமிழ்நாட்டின் 14 மாவட்ட சிலம்பக் கமிட்டிகளின் அதிகாரப்பூர்வ இணையதளம். ஆசான்கள், சங்கங்கள், 3% விளையாட்டு இடஒதுக்கீடு மற்றும் சான்றிதழ் சரிபார்ப்பு விவரங்களை இங்கே காணலாம்.'
-              : 'Official state apex council governing 14 district Silambam bodies, certified grandmasters (Asans), referee Dan belt accreditation, and 3% Tamil Nadu Public Sector & College Sports Quota under SDAT, SAI, ISC & ECOSOC UN affiliation.'}
+              ? 'தமிழ்நாட்டின் 14 மாவட்ட சிலம்பக் கமிட்டிகளின் அதிகாரப்பூர்வ இணையதளம். ஆசான்கள், சங்கங்கள், விளையாட்டு இடஒதுக்கீடு மற்றும் சான்றிதழ் சரிபார்ப்பு விவரங்களை இங்கே காணலாம்.'
+              : 'Official state apex council governing 14 district Silambam bodies, certified grandmasters (Asans), referee Dan belt accreditation, and Tamil Nadu Public Sector & College Sports Quota under SDAT, SAI, ISC & ECOSOC UN affiliation.'}
           </p>
 
           {/* Action Buttons */}

@@ -24,7 +24,7 @@ export const MasterDetailModal: React.FC<MasterDetailModalProps> = ({ master, cu
         <div className="flex items-center justify-between p-4 bg-slate-950 border-b border-slate-800">
           <div className="flex items-center gap-2">
             <TSCLogo size={28} />
-            <span className="text-xs font-bold text-amber-300 uppercase tracking-widest">
+              <span className="text-xs font-bold text-amber-300 uppercase tracking-widest">
               TSC Certified Master Profile & ID Card
             </span>
           </div>
@@ -75,7 +75,7 @@ export const MasterDetailModal: React.FC<MasterDetailModalProps> = ({ master, cu
                 <span>{master.designation}</span>
               </div>
 
-              <h2 className="text-2xl md:text-3xl font-black text-white font-serif leading-tight">
+                <h2 className="text-2xl md:text-3xl font-black text-white font-serif leading-tight">
                 {master.name}
               </h2>
               <p className="text-sm font-bold text-emerald-400 font-serif">
@@ -116,10 +116,7 @@ export const MasterDetailModal: React.FC<MasterDetailModalProps> = ({ master, cu
                 <span className="text-slate-400 block text-[10px]">District Association:</span>
                 <strong className="text-white font-serif">{master.districtName} District Silambam Committee</strong>
               </div>
-              <div>
-                <span className="text-slate-400 block text-[10px]">Affiliated Academy:</span>
-                <strong className="text-emerald-300 font-semibold">{master.academyName}</strong>
-              </div>
+              
               <div>
                 <span className="text-slate-400 block text-[10px]">Master Registration ID:</span>
                 <strong className="text-amber-300 font-mono">TSC-2026-ASAN-{master.id.toUpperCase()}</strong>

@@ -34,7 +34,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: cglM1Photo,
         beltRank: '6th Dan Black Belt',
         experienceYears: 52,
-        academyName: 'Founder of NAMAYA',
+        
         phone: '+91 98401 23456',
         email: 'rajendran.cgl@tn-silambam.org',
         address: 'No. 14, Main Road, Chengalpattu',
@@ -57,7 +57,7 @@ export const INITIAL_DISTRICTS: District[] = [
         // photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 25,
-        academyName: 'Namaya Silambam Academy',
+        
         phone: '+91 94442 88901',
         email: 'vijay.secretary.cgl@tn-silambam.org',
         address: 'GST Road, Maraimalai Nagar',
@@ -169,7 +169,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80',
         beltRank: '7th Dan Black Belt',
         experienceYears: 28,
-        academyName: 'Chennai Silambam Central Academy',
+        
         phone: '+91 98410 99887',
         email: 'manikandan.chn@tn-silambam.org',
         address: 'Mylapore, Chennai',
@@ -186,7 +186,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 21,
-        academyName: 'Agasthiyar Silambam Sangam',
+        
         phone: '+91 98402 11223',
         email: 'baskaran.chn@tn-silambam.org',
         address: 'T. Nagar, Chennai',
@@ -203,7 +203,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80',
         beltRank: '5th Dan Black Belt',
         experienceYears: 17,
-        academyName: 'Veera Nari Silambam Forum',
+        
         phone: '+91 97890 33445',
         email: 'revathi.chn@tn-silambam.org',
         address: 'Anna Nagar, Chennai',
@@ -240,7 +240,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80',
         beltRank: '7th Dan Black Belt',
         experienceYears: 31,
-        academyName: 'Kongu Veeran Silambam Kalari',
+        
         phone: '+91 98422 33445',
         email: 'devaraj.cbe@tn-silambam.org',
         address: 'RS Puram, Coimbatore',
@@ -257,7 +257,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 20,
-        academyName: 'Siruvani Silambam Academy',
+        
         phone: '+91 94430 88776',
         email: 'arumugam.cbe@tn-silambam.org',
         address: 'Gandhipuram, Coimbatore',
@@ -294,7 +294,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 26,
-        academyName: 'Bhavani Silambam Sangam',
+        
         phone: '+91 98430 55667',
         email: 'ganesan.erd@tn-silambam.org',
         address: 'Bhavani Main Road, Erode',
@@ -331,7 +331,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80',
         beltRank: '7th Dan Black Belt',
         experienceYears: 30,
-        academyName: 'Pallava Veera Silambam Academy',
+        
         phone: '+91 98405 77889',
         email: 'shanmugam.kpm@tn-silambam.org',
         address: 'Gandhi Road, Kanchipuram',
@@ -368,7 +368,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 23,
-        academyName: 'Karur Pasupatheeswarar Silambam Sangam',
+        
         phone: '+91 94433 22110',
         email: 'loganathan.krr@tn-silambam.org',
         address: 'Kovai Road, Karur',
@@ -405,7 +405,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
         beltRank: '9th Dan Senior Grandmaster',
         experienceYears: 42,
-        academyName: 'Pandyan Veera Kalari Gurukulam',
+        
         phone: '+91 98421 88900',
         email: 'pandian.mdu@tn-silambam.org',
         address: 'Tallakulam, Madurai',
@@ -427,7 +427,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80',
         beltRank: '7th Dan Black Belt',
         experienceYears: 25,
-        academyName: 'Meenakshi Amman Silambam Forum',
+        
         phone: '+91 98422 99001',
         email: 'muthu.mdu@tn-silambam.org',
         address: 'Simmakkal, Madurai',
@@ -464,7 +464,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 24,
-        academyName: 'Anjaneya Silambam Academy',
+        
         phone: '+91 98432 11990',
         email: 'periasamy.nmk@tn-silambam.org',
         address: 'Salem Road, Namakkal',
@@ -501,7 +501,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 21,
-        academyName: 'Nilgiri Blue Mountain Silambam Forum',
+        
         phone: '+91 94435 44332',
         email: 'richard.nlg@tn-silambam.org',
         address: 'Commercial Road, Ooty',
@@ -538,7 +538,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
         beltRank: '7th Dan Black Belt',
         experienceYears: 29,
-        academyName: 'Thondaiman Veera Silambam Sangam',
+        
         phone: '+91 98424 66778',
         email: 'veerapandian.pdk@tn-silambam.org',
         address: 'East Main Street, Pudukkottai',
@@ -575,7 +575,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
         beltRank: '7th Dan Black Belt',
         experienceYears: 27,
-        academyName: 'Salem Steel City Silambam Gurukulam',
+        
         phone: '+91 98427 33221',
         email: 'karthikeyan.slm@tn-silambam.org',
         address: 'Hasthampatti, Salem',
@@ -612,7 +612,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 25,
-        academyName: 'Kamarajar Veera Silambam Sangam',
+        
         phone: '+91 98435 88990',
         email: 'sundar.vdn@tn-silambam.org',
         address: 'Madurai Road, Virudhunagar',
@@ -649,7 +649,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80',
         beltRank: '7th Dan Black Belt',
         experienceYears: 28,
-        academyName: 'Valluvar Veera Silambam Forum',
+        
         phone: '+91 98403 44556',
         email: 'jayachandran.tlr@tn-silambam.org',
         address: 'JN Road, Thiruvallur',
@@ -686,7 +686,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
         beltRank: '8th Dan Senior Asan',
         experienceYears: 36,
-        academyName: 'Thamirabarani Veeram Kalari Gurukulam',
+        
         phone: '+91 98423 77665',
         email: 'subbiah.tnv@tn-silambam.org',
         address: 'Palayamkottai, Tirunelveli',
@@ -708,7 +708,7 @@ export const INITIAL_DISTRICTS: District[] = [
         photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
         beltRank: '6th Dan Black Belt',
         experienceYears: 22,
-        academyName: 'Nellai Kattabomman Silambam Sangam',
+        
         phone: '+91 98424 11223',
         email: 'nellaiyappan.tnv@tn-silambam.org',
         address: 'Tirunelveli Town',

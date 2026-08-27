@@ -217,13 +217,7 @@ export const CertificateVerifier: React.FC<CertificateVerifierProps> = ({ allMas
                   </p>
                 </div>
 
-                <div className="space-y-1">
-                  <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider block">Academy / Gurukulam</span>
-                  <p className="font-bold text-slate-800 flex items-center gap-1.5">
-                    <Building className="w-4 h-4 text-sky-700" />
-                    <span>{searchedMaster.academyName}</span>
-                  </p>
-                </div>
+                
               </div>
 
               {/* Achievements & Contact */}

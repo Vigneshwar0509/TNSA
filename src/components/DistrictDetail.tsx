@@ -27,8 +27,7 @@ export const DistrictDetail: React.FC<DistrictDetailProps> = ({
     const matchesSearch =
       m.name.toLowerCase().includes(districtSearch.toLowerCase()) ||
       m.nameTamil.includes(districtSearch) ||
-      m.designation.toLowerCase().includes(districtSearch.toLowerCase()) ||
-      m.academyName.toLowerCase().includes(districtSearch.toLowerCase());
+      m.designation.toLowerCase().includes(districtSearch.toLowerCase());
 
     if (filterDesignation === 'all') return matchesSearch;
     if (filterDesignation === 'president') {

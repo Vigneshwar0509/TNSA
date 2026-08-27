@@ -10,46 +10,27 @@ interface StateExecutiveProps {
 
 export const StateExecutive: React.FC<StateExecutiveProps> = ({ currentLang }) => {
   const stateLeaders = [
-    {
-      name: 'Dr. S. Kalaimani Asan',
-      nameTamil: 'டாக்டர் S. கலைமணி ஆசான்',
-      role: 'State President',
-      roleTamil: 'மாநிலத் தலைவர்',
-      rank: '8th Dan Black Belt',
-      photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
-      phone: '+91 98400 11223',
-      email: 'president@tn-silambam.org'
-    },
-    {
-      name: 'Grandmaster M. Vasanthkumar',
-      nameTamil: 'கிராண்ட்மாஸ்டர் M. வசந்தகுமார்',
-      role: 'General Secretary',
-      roleTamil: 'பொதுச் செயலாளர்',
-      rank: '8th Dan Black Belt',
-      photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
-      phone: '+91 98401 33445',
-      email: 'secretary@tn-silambam.org'
-    },
-    {
-      name: 'Master R. Jayaram',
-      nameTamil: 'மாஸ்டர் R. ஜெயராம்',
-      role: 'State Technical Director',
-      roleTamil: 'தொழில்நுட்ப இயக்குநர்',
-      rank: '7th Dan Black Belt',
-      photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80',
-      phone: '+91 98402 55667',
-      email: 'tech@tn-silambam.org'
-    },
-    {
-      name: 'Master K. Parvathi',
-      nameTamil: 'மாஸ்டர் K. பார்வதி',
-      role: 'State Treasurer',
-      roleTamil: 'மாநிலப் பொருளாளர்',
-      rank: '6th Dan Black Belt',
-      photo: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80',
-      phone: '+91 98403 77889',
-      email: 'treasurer@tn-silambam.org'
-    }
+    { name: 'J. Rajini', nameTamil: '', role: 'State Secretary (Thiruvallur)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'S.S. Mohanasundram', nameTamil: '', role: 'National 1st Vice President (SAI) - Erode', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'S. Raja', nameTamil: '', role: 'National Joint Secretary (SAI) - Thiruvallur', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'N. Sangeetha', nameTamil: '', role: 'National 2nd Vice President (SAI) - Thiruvallur', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'S.S. Kajindhiran', nameTamil: '', role: 'State Joint Secretary (Namakkal)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'M. Karthikeyan', nameTamil: '', role: 'State Joint Secretary (Karur)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'Dr. R. Hemalatha', nameTamil: '', role: 'State Joint Secretary (Salem)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'V. K. Packiaraj', nameTamil: '', role: 'Technical Director (ISC/SAI/TSC) - Madurai', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'R. Surya', nameTamil: '', role: 'State Vice-President (Chengalpattu)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'M. Baskar', nameTamil: '', role: 'Tournament Director (SAI) - Thiruvallur', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'S. Devanand', nameTamil: '', role: 'State Joint Secretary (Salem)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'P. Balamurugan', nameTamil: '', role: 'State President (Sivakasi)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'B. Hari Hara Manickam', nameTamil: '', role: 'State Joint Secretary (Sivakasi)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'R. Sasikumar', nameTamil: '', role: 'State Joint Secretary (Nilgiri)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'S. Rubesh', nameTamil: '', role: 'State Joint Secretary (Chennai)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'SS Kothul Alam', nameTamil: '', role: 'State Joint Secretary (Tirunelveli)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'S. Sriraman', nameTamil: '', role: 'State Joint Secretary (Kanchipuram)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'Ashmitha', nameTamil: '', role: 'Member (Kanchipuram)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'G. Manikandan', nameTamil: '', role: 'Member', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'Dr. Thiyagu Nagaraj', nameTamil: '', role: 'State Treasurer (Coimbatore)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
+    { name: 'M.S. Raja', nameTamil: '', role: 'Disciplinary Commission President (SAI)', roleTamil: '', rank: '', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80', phone: '', email: '' },
   ];
 
   return (
@@ -65,7 +46,7 @@ export const StateExecutive: React.FC<StateExecutiveProps> = ({ currentLang }) =
           {currentLang === 'ta' ? 'தமிழ்நாடு சிலம்பம் கமிட்டி மாநில நிர்வாகிகள்' : 'Tamil Nadu Silambam Committee Executive Officers'}
         </h2>
         <p className="text-xs md:text-sm text-[#fefce8]/90 mt-2 max-w-2xl">
-          Leading the administration, 14 district council affiliations, tournament sanctioning, referee Dan accreditation, and 3% sports quota policies under SDAT, SAI & ECOSOC UN.
+          Leading the administration, 14 district council affiliations, tournament sanctioning, referee Dan accreditation, and sports quota policies under SDAT, SAI & ECOSOC UN.
         </p>
       </div>
 

@@ -14,7 +14,7 @@ export const GovtQuotaDesk: React.FC<GovtQuotaDeskProps> = ({ currentLang }) => 
       date: '14 May 2021',
       title: 'Recognition of Silambam as Official Tamil Nadu State Heritage Sport',
       titleTamil: 'சிலம்பக் கலை தமிழ்நாட்டின் மாநில பாரம்பரிய விளையாட்டாக அதிகாரப்பூர்வ அங்கீகாரம்',
-      desc: 'Sanctions Silambam athletes for 3% Sports Quota reservation in Tamil Nadu Engineering Admissions (TNEA), Medical Seats & Arts Colleges.',
+      desc: 'Sanctions Silambam athletes for Sports Quota reservation in Tamil Nadu Engineering Admissions (TNEA), Medical Seats & Arts Colleges.',
       fileSize: '1.2 MB PDF'
     },
     {
@@ -52,12 +52,12 @@ export const GovtQuotaDesk: React.FC<GovtQuotaDeskProps> = ({ currentLang }) => 
 
           <h2 className="text-2xl md:text-4xl font-black uppercase tracking-tight font-serif text-white">
             {currentLang === 'ta'
-              ? 'தமிழ்நாடு அரசு 3% விளையாட்டு இடஒதுக்கீடு & அரசாணைகள் (G.O.)'
-              : 'Tamil Nadu Govt 3% Sports Quota & Official Orders (G.O.)'}
+              ? 'தமிழ்நாடு அரசு விளையாட்டு இடஒதுக்கீடு & அரசாணைகள் (G.O.)'
+              : 'Tamil Nadu Govt Sports Quota & Official Orders (G.O.)'}
           </h2>
 
           <p className="text-xs md:text-sm text-[#fefce8]/90 font-serif max-w-3xl leading-relaxed">
-            Silambam practitioners certified by the Tamil Nadu Silambam Committee are officially eligible for direct 3% Sports Quota seats in Anna University TNEA admissions, Medical colleges, and recruitment in TNPSC public service jobs.
+            Silambam practitioners certified by the Tamil Nadu Silambam Committee are officially eligible for direct Sports Quota seats in Anna University TNEA admissions, Medical colleges, and recruitment in TNPSC public service jobs.
           </p>
         </div>
       </div>
@@ -75,7 +75,7 @@ export const GovtQuotaDesk: React.FC<GovtQuotaDeskProps> = ({ currentLang }) => 
               <h3 className="text-lg font-extrabold uppercase text-[#800000] tracking-tight">
                 Higher Education Admissions (TNEA & Medical)
               </h3>
-              <p className="text-xs font-bold text-slate-600">3% Reservation Category in College Admissions</p>
+              <p className="text-xs font-bold text-slate-600">Reservation Category in College Admissions</p>
             </div>
           </div>
 

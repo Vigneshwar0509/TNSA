@@ -30,7 +30,6 @@ export const Header: React.FC<HeaderProps> = ({
     { id: 'home', label: 'Home', labelTamil: 'முகப்பு', icon: Shield },
     { id: 'districts', label: '14 Districts', labelTamil: '14 மாவட்டங்கள்', icon: Users },
     { id: 'verify', label: 'Pass Verification', labelTamil: 'சான்றிதழ் சரிபார்ப்பு', icon: ShieldCheck },
-    { id: 'quota', label: '3% Sports Quota', labelTamil: '3% இடஒதுக்கீடு', icon: GraduationCap },
     { id: 'masters', label: 'Master Directory', labelTamil: 'ஆசான்கள் விபரம்', icon: Award },
     { id: 'weapons', label: 'Silambam Art', labelTamil: 'சிலம்பக் கலை', icon: BookOpen },
     { id: 'leadership', label: 'State Board', labelTamil: 'மாநிலக் குழு', icon: Sparkles },
@@ -53,17 +52,17 @@ export const Header: React.FC<HeaderProps> = ({
           {/* Left: Official Government Seal Header */}
           <div className="flex items-center gap-2 text-[#fef08a] font-bold tracking-wide text-[11px]">
             <TNGovtEmblem size={18} />
-            <span className="uppercase tracking-wider">
+            {/* <span className="uppercase tracking-wider">
               {currentLang === 'ta'
                 ? 'தமிழ்நாடு அரசு • இளைஞர் நலன் மற்றும் விளையாட்டு மேம்பாட்டுத் துறை'
                 : 'GOVERNMENT OF TAMIL NADU • YOUTH WELFARE & SPORTS DEVELOPMENT'}
-            </span>
+            </span> */}
           </div>
 
           {/* Right: Compact Badges & Language Toggle */}
           <div className="flex items-center gap-3">
             <div className="hidden md:flex items-center gap-2 text-[10px] text-[#fef08a]/80 font-bold uppercase tracking-wider">
-              <span>SDAT</span> • <span>SAI INDIA</span> • <span>ISC WORLD</span> • <span>ECOSOC UN</span>
+              {/* <span>SDAT</span> • <span>SAI INDIA</span> • <span>ISC WORLD</span> • <span>ECOSOC UN</span> */}
             </div>
 
             <button
@@ -97,11 +96,11 @@ export const Header: React.FC<HeaderProps> = ({
               <h1 className="text-base md:text-xl font-black tracking-wider text-[#facc15] uppercase leading-tight">
                 {currentLang === 'ta' ? 'தமிழ்நாடு சிலம்பம் கமிட்டி' : 'Tamil Nadu Silambam Committee'}
               </h1>
-              <p className="text-[11px] font-bold text-white italic">
+              {/* <p className="text-[11px] font-bold text-white italic">
                 {currentLang === 'ta'
                   ? 'மாநில அதிகாரப்பூர்வ தலைமை நிர்வாகக் குழு'
                   : 'Official State Governing Body for Silambam Martial Arts'}
-              </p>
+              </p> */}
             </div>
           </button>
 
@@ -131,19 +130,19 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* Slender Gazette Circular Ticker */}
-        <div className="mt-2 bg-[#450a0a] border border-[#facc15]/30 rounded px-2 py-1 flex items-center gap-2 overflow-hidden text-xs">
-          <div className="bg-[#facc15] text-[#700000] font-black px-2 py-0.5 rounded text-[10px] uppercase tracking-wider shrink-0 flex items-center gap-1">
+        {/* <div className="mt-2 bg-[#450a0a] border border-[#facc15]/30 rounded px-2 py-1 flex items-center gap-2 overflow-hidden text-xs"> */}
+          {/* <div className="bg-[#facc15] text-[#700000] font-black px-2 py-0.5 rounded text-[10px] uppercase tracking-wider shrink-0 flex items-center gap-1">
             <BellRing className="w-3 h-3 text-[#700000] animate-pulse" />
             <span>Govt Circulars</span>
-          </div>
-          <div className="overflow-hidden whitespace-nowrap w-full">
-            <div className="inline-block animate-marquee text-[#fef08a] font-medium text-[11px] space-x-6">
-              <span>📜 G.O. Ms No. 102: 3% Sports Quota Reservation for Silambam Athletes in TNEA Engineering Counselling.</span>
-              <span>• 🥋 Annual Master Dan Grading Examination Registrations open across 14 Districts.</span>
-              <span>• 🏆 Tamil Nadu State Championship 2026 sanction list released.</span>
-            </div>
-          </div>
-        </div>
+          </div> */}
+          {/* <div className="overflow-hidden whitespace-nowrap w-full"> */}
+            {/* <div className="inline-block animate-marquee text-[#fef08a] font-medium text-[11px] space-x-6"> */}
+              {/* <span>📜 G.O. Ms No. 102: Sports Quota Reservation for Silambam Athletes in TNEA Engineering Counselling.</span> */}
+              {/* <span>• 🥋 Annual Master Dan Grading Examination Registrations open across 14 Districts.</span> */}
+              {/* <span>• 🏆 Tamil Nadu State Championship 2026 sanction list released.</span> */}
+            {/* </div> */}
+          {/* </div> */}
+        {/* </div> */}
       </div>
 
       {/* 3. Clean Sticky Main Navigation Menu Bar */}
@@ -163,7 +162,7 @@ export const Header: React.FC<HeaderProps> = ({
                     className={`flex items-center gap-1.5 px-3 py-1.5 rounded text-[11px] font-bold uppercase tracking-wider transition-all ${
                       isActive
                         ? 'bg-[#facc15] text-[#700000] font-extrabold shadow-sm'
-                        : 'text-[#fef08a] hover:text-white hover:bg-[#450a0a]'
+                          : 'text-[#fef08a] hover:text-white hover:bg-[#450a0a]'
                     }`}
                   >
                     <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#700000]' : 'text-[#facc15]'}`} />

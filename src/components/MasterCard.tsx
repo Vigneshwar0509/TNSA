@@ -12,11 +12,11 @@ export const MasterCard: React.FC<MasterCardProps> = ({ master, currentLang, onV
   // Designation styling colors for Official Government theme
   const getDesignationBadgeColor = (desig: string) => {
     const lower = desig.toLowerCase();
-    if (lower.includes('president') || lower.includes('patron')) {
-      return 'bg-[#700000] text-[#facc15] font-black uppercase tracking-wider shadow-sm';
+      if (lower.includes('president') || lower.includes('patron')) {
+        return 'bg-[#700000] text-[#facc15] font-black uppercase tracking-wider shadow-sm';
     }
     if (lower.includes('secretary')) {
-      return 'bg-[#facc15] text-[#700000] font-bold uppercase tracking-wider shadow-sm';
+        return 'bg-[#facc15] text-[#700000] font-bold uppercase tracking-wider shadow-sm';
     }
     if (lower.includes('treasurer')) {
       return 'bg-slate-800 text-white font-bold uppercase tracking-wider';
@@ -79,13 +79,9 @@ export const MasterCard: React.FC<MasterCardProps> = ({ master, currentLang, onV
           </div>
 
           {/* Quick Info Grid */}
-          <div className="mt-4 pt-3 border-t border-slate-200 space-y-2 text-xs text-slate-700">
+            <div className="mt-4 pt-3 border-t border-slate-200 space-y-2 text-xs text-slate-700">
             
-            {/* Academy Name */}
-            <div className="flex items-start gap-2">
-              <Building className="w-3.5 h-3.5 text-[#700000] shrink-0 mt-0.5" />
-              <span className="text-slate-900 font-semibold italic line-clamp-1">{master.academyName}</span>
-            </div>
+            
 
             {/* Experience & District */}
             <div className="flex items-center justify-between text-[10px] text-slate-800 uppercase tracking-wider bg-[#fefce8] p-2 rounded border border-[#facc15]">

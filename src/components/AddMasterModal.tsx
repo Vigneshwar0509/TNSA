@@ -25,7 +25,6 @@ export const AddMasterModal: React.FC<AddMasterModalProps> = ({
   const [designationTamil, setDesignationTamil] = useState('மாவட்ட இணைச் செயலாளர்');
   const [beltRank, setBeltRank] = useState('5th Dan Black Belt');
   const [experienceYears, setExperienceYears] = useState<number>(15);
-  const [academyName, setAcademyName] = useState('');
   const [phone, setPhone] = useState('+91 ');
   const [email, setEmail] = useState('');
   const [photoUrl, setPhotoUrl] = useState('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80');
@@ -48,7 +47,7 @@ export const AddMasterModal: React.FC<AddMasterModalProps> = ({
       photoUrl: photoUrl.trim(),
       beltRank,
       experienceYears: Number(experienceYears) || 10,
-      academyName: academyName.trim() || 'TamilNadu Silambam Academy',
+      
       phone: phone.trim(),
       email: email.trim() || 'master@tn-silambam.org',
       address: `${selectedDistrict?.name || 'Chengalpattu'}, Tamil Nadu`,
@@ -153,17 +152,6 @@ export const AddMasterModal: React.FC<AddMasterModalProps> = ({
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label className="block text-slate-300 font-bold mb-1">Academy Name</label>
-              <input
-                type="text"
-                value={academyName}
-                onChange={(e) => setAcademyName(e.target.value)}
-                placeholder="e.g. Mamallan Silambam Academy"
-                className="w-full p-2.5 rounded-xl bg-slate-950 text-white border border-slate-700 focus:ring-2 focus:ring-emerald-500 outline-none"
-              />
-            </div>
-
             <div>
               <label className="block text-slate-300 font-bold mb-1">Years of Experience</label>
               <input

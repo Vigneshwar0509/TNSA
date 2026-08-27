@@ -12,7 +12,6 @@ import { SilambamHistory } from './components/SilambamHistory';
 import { StateExecutive } from './components/StateExecutive';
 import { TournamentsView } from './components/TournamentsView';
 import { CertificateVerifier } from './components/CertificateVerifier';
-import { GovtQuotaDesk } from './components/GovtQuotaDesk';
 import { Footer } from './components/Footer';
 import { Award, ShieldCheck, Users, Search } from 'lucide-react';
 
@@ -95,8 +94,7 @@ export default function App() {
       m.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
       m.nameTamil.includes(searchQuery) ||
       m.districtName.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      m.designation.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      m.academyName.toLowerCase().includes(searchQuery.toLowerCase())
+      m.designation.toLowerCase().includes(searchQuery.toLowerCase())
     );
   });
 
@@ -170,12 +168,7 @@ export default function App() {
               />
             )}
 
-            {/* VIEW 3.6: 3% SPORTS QUOTA DESK TAB */}
-            {activeTab === 'quota' && (
-              <GovtQuotaDesk
-                currentLang={currentLang}
-              />
-            )}
+            {/* VIEW 3.6: SPORTS QUOTA DESK TAB (removed) */}
 
             {/* VIEW 4: MASTER DIRECTORY TAB */}
             {activeTab === 'masters' && (

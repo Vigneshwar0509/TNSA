@@ -11,7 +11,6 @@ export interface Master {
   photoUrl: string;
   beltRank: string;
   experienceYears: number;
-  academyName: string;
   phone: string;
   email: string;
   address: string;
