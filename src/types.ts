@@ -16,6 +16,7 @@ export interface Master {
   address: string;
   achievements: string[];
   isChiefMaster?: boolean;
+  isVerified?: boolean;
 }
 
 export interface District {
@@ -24,6 +25,11 @@ export interface District {
   nameTamil: string;
   code: string;
   heroBannerImage: string;
+  heroImageCredit?: {
+    attribution: string;
+    sourceUrl: string;
+    license: string;
+  };
   groupPhotoCaption: string;
   description: string;
   descriptionTamil: string;
@@ -32,9 +38,9 @@ export interface District {
   contactPhone: string;
   email: string;
   mastersCount: number;
-  clubsCount: number;
-  studentCount: number;
-  establishedYear: number;
+  clubsCount: number | null;
+  studentCount: number | null;
+  establishedYear: number | null;
   masters: Master[];
 }
 

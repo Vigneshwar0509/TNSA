@@ -1,7 +1,7 @@
 import React from 'react';
 import { Language, District } from '../types';
-import { ShieldCheck, Users, Trophy, ChevronRight, Sparkles, Award, MapPin, GraduationCap } from 'lucide-react';
-import { TSCLogo, SAILogo, ISCLogo, EcosocUnLogo, TNGovtEmblem } from './Logos';
+import { Users, ChevronRight, MapPin, ArrowUpRight, Sparkles } from 'lucide-react';
+import { TSCLogo, SAILogo, ISCLogo, EcosocUnLogo } from './Logos';
 
 interface HeroProps {
   currentLang: Language;
@@ -16,142 +16,122 @@ export const Hero: React.FC<HeroProps> = ({
   onSelectDistrict,
   onExploreDistricts
 }) => {
+  const masterCount = districts.reduce((count, district) => count + district.masters.length, 0);
+
   return (
-    <div className="space-y-8 font-serif">
-      
-      {/* Main Hero Visual Card */}
-      <div className="relative rounded-2xl overflow-hidden bg-[#700000] border-2 border-[#facc15] shadow-2xl">
-        
-        {/* Background Image with Dark Gradient Overlay */}
-        <div className="absolute inset-0 z-0">
-          <img
-            src="https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=1600&q=80"
-            alt="Silambam Traditional Martial Art"
-            className="w-full h-full object-cover filter brightness-30 contrast-125 mix-blend-multiply"
-            referrerPolicy="no-referrer"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#450a0a] via-[#700000]/90 to-[#450a0a]/80"></div>
-        </div>
+    <div className="space-y-7">
+      <section className="relative isolate min-h-[480px] overflow-hidden rounded-[2rem] bg-[#194d68] shadow-2xl">
+        <img
+          src="https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=1600&q=80"
+          alt="Silambam Traditional Martial Art"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+          referrerPolicy="no-referrer"
+        />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#0d2c3d] via-[#194d68]/95 to-[#194d68]/55" />
+        <div className="absolute -right-20 -top-24 -z-10 h-80 w-80 rounded-full border border-[#e1a15e]/25 sm:h-[28rem] sm:w-[28rem]" />
+        <div className="absolute -right-10 -top-14 -z-10 h-64 w-64 rounded-full border border-[#e1a15e]/20 sm:h-96 sm:w-96" />
 
-        {/* Hero Content */}
-        <div className="relative z-10 p-6 md:p-12 lg:p-16 space-y-6 max-w-4xl text-white">
-          
-          {/* Top Badge */}
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#facc15] text-[#700000] text-xs font-black uppercase tracking-widest rounded shadow">
-              <TNGovtEmblem size={16} />
-              <span>Government Recognized State Body</span>
-            </span>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#450a0a] text-[#fef08a] border border-[#facc15]/40 text-xs font-bold uppercase tracking-widest rounded">
-              <span>Sports Quota Sanctioned</span>
-            </span>
-          </div>
+        <div className="grid min-h-[480px] items-center gap-8 p-6 sm:p-10 lg:grid-cols-[1.25fr_0.75fr] lg:p-14">
+          <div className="max-w-3xl space-y-6 text-white">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#e1a15e]/50 bg-[#0d2c3d]/70 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#f2c08c]">
+              <Sparkles className="h-3.5 w-3.5" />
+              <span>Living Tamil Martial Heritage</span>
+            </div>
 
-          {/* Heading */}
-          <div className="space-y-2">
-            <h1 className="text-3xl sm:text-5xl lg:text-7xl font-black text-white uppercase tracking-tight leading-tight">
-              {currentLang === 'ta' ? 'தமிழ்நாடு சிலம்பம் கமிட்டி' : 'Tamil Nadu Silambam Committee'}
-            </h1>
-            <p className="text-xl sm:text-2xl font-bold text-[#facc15] italic">
-              மாநில அதிகாரப்பூர்வ தலைமை நிர்வாகக் குழு
+            <div className="space-y-3">
+              <h1 className="max-w-2xl text-4xl font-black leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">
+                {currentLang === 'ta' ? 'தமிழ்நாடு சிலம்பம் கமிட்டி' : 'Tamil Nadu Silambam Committee'}
+              </h1>
+              <p className="text-lg font-semibold text-[#e7b77e] sm:text-2xl">
+                மாநில அதிகாரப்பூர்வ தலைமை நிர்வாகக் குழு
+              </p>
+            </div>
+
+            <p className="max-w-2xl text-sm leading-7 text-[#f2eee5]/85 sm:text-base">
+              {currentLang === 'ta'
+                ? 'தமிழ்நாட்டின் 14 மாவட்ட சிலம்பக் கமிட்டிகளின் அதிகாரப்பூர்வ இணையதளம். ஆசான்கள், சங்கங்கள், விளையாட்டு இடஒதுக்கீடு மற்றும் சான்றிதழ் சரிபார்ப்பு விவரங்களை இங்கே காணலாம்.'
+                : 'Official state apex council governing 14 district Silambam bodies, certified grandmasters (Asans), referee Dan belt accreditation, and Tamil Nadu Public Sector & College Sports Quota under SDAT, SAI, ISC & ECOSOC UN affiliation.'}
             </p>
-          </div>
 
-          {/* Description */}
-          <p className="text-sm sm:text-base text-[#fefce8]/90 leading-relaxed max-w-2xl">
-            {currentLang === 'ta'
-              ? 'தமிழ்நாட்டின் 14 மாவட்ட சிலம்பக் கமிட்டிகளின் அதிகாரப்பூர்வ இணையதளம். ஆசான்கள், சங்கங்கள், விளையாட்டு இடஒதுக்கீடு மற்றும் சான்றிதழ் சரிபார்ப்பு விவரங்களை இங்கே காணலாம்.'
-              : 'Official state apex council governing 14 district Silambam bodies, certified grandmasters (Asans), referee Dan belt accreditation, and Tamil Nadu Public Sector & College Sports Quota under SDAT, SAI, ISC & ECOSOC UN affiliation.'}
-          </p>
-
-          {/* Action Buttons */}
-          <div className="flex flex-wrap items-center gap-4 pt-2">
-            
-            {/* Primary Action: Go to Chengalpattu Featured District */}
-            <button
-              onClick={() => onSelectDistrict('chengalpattu')}
-              className="flex items-center gap-2 px-6 py-3.5 rounded bg-[#facc15] hover:bg-[#eab308] text-[#700000] font-black text-xs uppercase tracking-widest shadow-xl transition-all hover:scale-105 active:scale-95"
-            >
-              <span>Explore Chengalpattu Association</span>
-              <ChevronRight className="w-4 h-4 text-[#700000] stroke-[3]" />
-            </button>
-
-            {/* Secondary Action: All 14 Districts */}
-            <button
-              onClick={onExploreDistricts}
-              className="flex items-center gap-2 px-6 py-3.5 rounded bg-[#450a0a] hover:bg-[#600000] text-white font-bold text-xs uppercase tracking-widest border border-[#facc15]/50 shadow-lg transition-all"
-            >
-              <Users className="w-4 h-4 text-[#facc15]" />
-              <span>Browse All 14 Districts</span>
-            </button>
-          </div>
-
-          {/* 4 Logos Bar inside Hero */}
-          <div className="pt-6 border-t border-[#facc15]/30 flex flex-wrap items-center gap-6">
-            <span className="text-[10px] font-bold text-[#fef08a] uppercase tracking-[0.2em] block w-full sm:w-auto">
-              Accredited International Bodies:
-            </span>
-            <div className="flex items-center gap-4 bg-[#450a0a]/90 p-2.5 rounded-xl border border-[#facc15]/40">
-              <div className="flex items-center gap-2 text-xs font-bold text-[#facc15] uppercase tracking-widest">
-                <TSCLogo size={26} />
-                <span>TSC State</span>
-              </div>
-              <div className="w-px h-6 bg-[#facc15]/30"></div>
-              <div className="flex items-center gap-2 text-xs font-bold text-white uppercase tracking-widest">
-                <SAILogo size={26} />
-                <span>SAI India</span>
-              </div>
-              <div className="w-px h-6 bg-[#facc15]/30"></div>
-              <div className="flex items-center gap-2 text-xs font-bold text-[#fef08a] uppercase tracking-widest">
-                <ISCLogo size={26} />
-                <span>ISC World</span>
-              </div>
-              <div className="w-px h-6 bg-[#facc15]/30"></div>
-              <div className="flex items-center gap-2 text-xs font-bold text-sky-200 uppercase tracking-widest">
-                <EcosocUnLogo size={26} />
-                <span>ECOSOC UN</span>
-              </div>
+            <div className="flex flex-wrap gap-3 pt-1">
+              <button
+                onClick={() => onSelectDistrict('chengalpattu')}
+                className="group flex items-center gap-2 rounded-full bg-[#e1a15e] px-5 py-3 text-xs font-extrabold uppercase tracking-wider text-[#17374a] shadow-lg transition hover:bg-[#f0bd83] active:scale-[0.98]"
+              >
+                <span>Explore Chengalpattu Association</span>
+                <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </button>
+              <button
+                onClick={onExploreDistricts}
+                className="flex items-center gap-2 rounded-full border border-white/35 bg-white/10 px-5 py-3 text-xs font-bold uppercase tracking-wider text-white backdrop-blur transition hover:bg-white/20"
+              >
+                <Users className="h-4 w-4 text-[#e7b77e]" />
+                <span>Browse All 14 Districts</span>
+              </button>
             </div>
           </div>
 
-        </div>
-      </div>
-
-      {/* 14 Districts Quick Selector Bar */}
-      <div className="bg-white text-slate-900 p-6 rounded-2xl border-2 border-[#800000] shadow-xl space-y-4">
-        <div className="flex items-center justify-between border-b-2 border-[#800000] pb-3">
-          <div className="flex items-center gap-2 text-[#800000] font-black text-sm uppercase tracking-wider">
-            <MapPin className="w-5 h-5 text-[#800000]" />
-            <span>Select District Association Portal:</span>
+          <div className="hidden justify-self-end lg:block">
+            <div className="relative flex h-64 w-64 items-center justify-center rounded-full border border-[#e1a15e]/40 bg-[#0d2c3d]/35 p-7 backdrop-blur-sm xl:h-72 xl:w-72">
+              <div className="absolute inset-3 rounded-full border border-white/15" />
+              <TSCLogo className="h-full w-full drop-shadow-2xl" />
+            </div>
           </div>
-          <span className="text-xs font-bold bg-[#fefce8] text-[#700000] border border-[#facc15] px-2.5 py-1 rounded uppercase tracking-widest">
-            14 Districts Affiliated
+
+          <div className="grid grid-cols-2 gap-3 border-t border-white/15 pt-5 sm:flex sm:items-center sm:gap-8 lg:col-span-2">
+            <div>
+              <span className="block text-2xl font-black text-white">{districts.length}</span>
+              <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white/60">District associations</span>
+            </div>
+            <div>
+              <span className="block text-2xl font-black text-white">{masterCount}</span>
+              <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white/60">Listed masters</span>
+            </div>
+            <div className="col-span-2 flex items-center gap-4 sm:ml-auto sm:col-span-1">
+              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-white/50">Affiliated with</span>
+              <div className="flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-2">
+                <TSCLogo size={24} />
+                <SAILogo size={24} />
+                <ISCLogo size={24} />
+                <EcosocUnLogo size={24} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="rounded-3xl border border-[#d8cbb7] bg-[#fffaf0] p-5 shadow-sm sm:p-7">
+        <div className="mb-4 flex flex-wrap items-end justify-between gap-3 border-b border-[#e6dac8] pb-4">
+          <div>
+            <span className="mb-1 block text-[10px] font-bold uppercase tracking-[0.2em] text-[#9a6035]">Across Tamil Nadu</span>
+            <h2 className="flex items-center gap-2 text-lg font-bold text-[#17374a] sm:text-xl">
+              <MapPin className="h-5 w-5 text-[#b77742]" />
+              <span>Select District Association Portal</span>
+            </h2>
+          </div>
+          <span className="rounded-full bg-[#e9dfce] px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-[#536978]">
+            {districts.length} Districts Affiliated
           </span>
         </div>
 
-        {/* District Chips */}
         <div className="flex flex-wrap gap-2">
-          {districts.map((d) => (
+          {districts.map((district) => (
             <button
-              key={d.id}
-              onClick={() => onSelectDistrict(d.id)}
-              className={`px-3 py-2 rounded text-xs font-bold border transition-all flex items-center gap-1.5 uppercase tracking-wider ${
-                d.id === 'chengalpattu'
-                  ? 'bg-[#800000] text-[#facc15] border-[#800000] font-extrabold shadow'
-                  : 'bg-slate-50 text-slate-800 border-slate-300 hover:border-[#800000] hover:bg-[#fefce8]'
+              key={district.id}
+              onClick={() => onSelectDistrict(district.id)}
+              className={`group flex items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-semibold transition ${
+                district.id === 'chengalpattu'
+                  ? 'border-[#1f5874] bg-[#1f5874] text-[#fffaf0] shadow-sm'
+                  : 'border-[#ded3c2] bg-white text-[#3d5968] hover:border-[#b77742] hover:bg-[#f7efe2]'
               }`}
             >
-              <span>{d.name}</span>
-              <span className="text-[10px] opacity-70">({d.nameTamil})</span>
-              {d.id === 'chengalpattu' && (
-                <span className="w-2 h-2 rounded-full bg-[#facc15] animate-pulse"></span>
-              )}
+              <span>{district.name}</span>
+              <span className="text-[10px] opacity-65">({district.nameTamil})</span>
+              {district.id === 'chengalpattu' && <ArrowUpRight className="h-3.5 w-3.5 text-[#efba80]" />}
             </button>
           ))}
         </div>
-      </div>
-
+      </section>
     </div>
   );
 };
-

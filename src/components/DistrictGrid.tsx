@@ -66,7 +66,7 @@ export const DistrictGrid: React.FC<DistrictGridProps> = ({
             <div className="relative h-48 w-full overflow-hidden bg-slate-900">
               <img
                 src={district.heroBannerImage}
-                alt={`${district.name} District Group Photo`}
+                alt={`${district.name} District banner`}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 referrerPolicy="no-referrer"
               />
@@ -93,6 +93,19 @@ export const DistrictGrid: React.FC<DistrictGridProps> = ({
                     {district.nameTamil} மாவட்டம்
                   </p>
                 </div>
+                {district.heroImageCredit && (
+                  <a
+                    href={district.heroImageCredit.sourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={(event) => event.stopPropagation()}
+                    className="text-[8px] text-white/80 hover:text-white text-right"
+                  >
+                    Photo: {district.heroImageCredit.attribution}
+                    <br />
+                    {district.heroImageCredit.license}
+                  </a>
+                )}
               </div>
             </div>
 
@@ -116,7 +129,7 @@ export const DistrictGrid: React.FC<DistrictGridProps> = ({
                 <div className="flex items-center gap-2 text-slate-800">
                   <Building className="w-4 h-4 text-[#700000] shrink-0" />
                   <div>
-                    <span className="block font-black text-[#700000] text-base italic">{district.clubsCount}</span>
+                    <span className="block font-black text-[#700000] text-base italic">{district.clubsCount ?? '—'}</span>
                     <span className="text-[10px] text-slate-600 font-bold uppercase tracking-widest">Clubs</span>
                   </div>
                 </div>

@@ -1,7 +1,50 @@
 import { District, Master } from '../types';
-import chengalpattuHeroImage from '../assets/images/masters/team1.jpeg';
+import chengalpattuLandmarkPhoto from '../assets/images/chengalpattu-mahabalipuram.jpg';
+import chennaiLandmarkPhoto from '../assets/images/chennai-marina.jpg';
+import coimbatoreLandmarkPhoto from '../assets/images/coimbatore-marudhamalai.jpg';
+import kanchipuramLandmarkPhoto from '../assets/images/kanchipuram-ekambareswarar.jpg';
+import maduraiLandmarkPhoto from '../assets/images/madurai-meenakshi.jpg';
+import nilgirisLandmarkPhoto from '../assets/images/nilgiris-doddabetta.jpg';
+import pudukkottaiLandmarkPhoto from '../assets/images/pudukkottai-sittannavasal.jpg';
+import salemLandmarkPhoto from '../assets/images/salem-mettur-dam.jpg';
+import virudhunagarLandmarkPhoto from '../assets/images/virudhunagar-andal-temple.jpg';
+import tirunelveliLandmarkPhoto from '../assets/images/tirunelveli-nellaiappar.jpg';
 import cglM1Photo from '../assets/images/masters/grandmaster.jpeg';
 import cglM2Photo from '../assets/images/masters/suryaceo.jpeg';
+import cglM3Photo from '../assets/images/masters/vij.jpeg';
+import cglM4Photo from '../assets/images/masters/vim.jpeg';
+import cglM5Photo from '../assets/images/masters/kir1.jpeg';
+import cglM6Photo from '../assets/images/masters/manu.jpeg';
+import chennaiVinothPhoto from '../assets/images/masters/chennai-vinoth-kumar.jpg';
+import chennaiElavarasanPhoto from '../assets/images/masters/chennai-elavarasan.jpg';
+import chennaiDhatchanamoorthyPhoto from '../assets/images/masters/chennai-dhatchanamoorthy.jpg';
+import karurKajindiranPhoto from '../assets/images/masters/karur-1-1.jpeg';
+import karurKarthikeyanPhoto from '../assets/images/masters/karur-1-2.jpeg';
+import namakkalSekarPhoto from '../assets/images/masters/namakkal-1-1.jpeg';
+import namakkalKajindiranPhoto from '../assets/images/masters/namakkal-1-2.jpeg';
+import namakkalKarthikeyanPhoto from '../assets/images/masters/namakkal-1-3.jpeg';
+import karurLandmarkPhoto from '../assets/images/karur-pasupatheeswarar.jpg';
+import namakkalLandmarkPhoto from '../assets/images/namakkal-fort.jpg';
+import thiruvallurLandmarkPhoto from '../assets/images/thiruvallur-tiruttani-temple.jpg';
+import erodeBhavaniTemplePhoto from '../assets/images/erode-bhavani-temple.jpg';
+import erodeMohanaSundaramPhoto from '../assets/images/masters/erode-mohana-sundaram.jpg';
+import erodeKanagarajPhoto from '../assets/images/masters/erode-kanagaraj.jpeg';
+import erodeDineshrajPhoto from '../assets/images/masters/erode-dineshraj.jpeg';
+import erodeBalamuruganPhoto from '../assets/images/masters/erode-balamurugan.jpeg';
+import erodeGopinathPhoto from '../assets/images/masters/erode-gopinath.jpeg';
+import thiruvallurM1Photo from '../assets/images/masters/page-1.jpg';
+import thiruvallurM2Photo from '../assets/images/masters/page-2.jpg';
+import thiruvallurM3Photo from '../assets/images/masters/page-3.jpg';
+import thiruvallurM4Photo from '../assets/images/masters/page-4.jpg';
+import thiruvallurM5Photo from '../assets/images/masters/page-5.jpg';
+import thiruvallurM6Photo from '../assets/images/masters/page-6.jpg';
+import thiruvallurM7Photo from '../assets/images/masters/page-7.jpg';
+import thiruvallurM8Photo from '../assets/images/masters/page-8.jpg';
+import thiruvallurM9Photo from '../assets/images/masters/page-9.jpg';
+import thiruvallurM10Photo from '../assets/images/masters/page-10.jpg';
+import thiruvallurM11Photo from '../assets/images/masters/page-11.jpg';
+import thiruvallurM12Photo from '../assets/images/masters/page-12.jpg';
+import thiruvallurM13Photo from '../assets/images/masters/page-13.jpg';
 
 
 export const INITIAL_DISTRICTS: District[] = [
@@ -10,8 +53,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Chengalpattu',
     nameTamil: 'செங்கல்பட்டை',
     code: 'CGL',
-    heroBannerImage: chengalpattuHeroImage,
-    groupPhotoCaption: 'Official Chengalpattu District Silambam Committee Executive Board & Grandmasters Team Photo 2026',
+    heroBannerImage: chengalpattuLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Vyacheslav Argenberg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Mamallapuram,_Shore_Temple,_Bay_of_Bengal,_India.jpg',
+      license: 'CC BY 4.0'
+    },
+    groupPhotoCaption: 'Shore Temple, Mamallapuram, Chengalpattu',
     description: 'Premier coastal Silambam hub of Tamil Nadu hosting state-level staff fencing championships, traditional martial art training camps, and referee certification programs.',
     descriptionTamil: 'தமிழ்நாட்டின் முதன்மை சிலம்பக் கலை மையம். மாநில அளவிலான சிலம்பப் போட்டிகள் மற்றும் ஆசான் பயிற்சிகள் வழங்கும் மாவட்டம்.',
     headquarters: 'GST Road, Chengalpattu, TN 603001',
@@ -62,82 +110,93 @@ export const INITIAL_DISTRICTS: District[] = [
         email: 'vijay.secretary.cgl@tn-silambam.org',
         address: 'GST Road, Maraimalai Nagar',
         achievements: [
-          'Organized 12 State Level Silambam Championships',
+          'Organized 12 State Level          npm run dev Silambam Championships',
           'Gold Medalist in Surul Vaal & Velkambu (1998)',
           'National Silambam Association Certified Examiner'
         ]
+      },
+      {
+        id: 'cgl-m3',
+        name: 'S. Vijayakumar. DECE, MSC',
+        nameTamil: 'எஸ். விஜயகுமார். டி.இ.சி.இ., எம்.எஸ்.சி.',
+        designation: 'Namaya Manager',
+        designationTamil: 'நிறுவன மேலாளர்',
+        districtId: 'chengalpattu',
+        districtName: 'Chengalpattu',
+        photoUrl: cglM3Photo,
+        // photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
+        beltRank: 'Silambam Black Belt',
+        experienceYears: 10,
+        
+        phone: '+91 94442 88901',
+        email: 'vijay.secretary.cgl@tn-silambam.org',
+        address: 'GST Road, Maraimalai Nagar',
+        achievements: [
+          'International Master',
+          'International referee',
+          'Silambam black belt'
+        ]
+      },
+      {
+        id: 'cgl-m3',
+        name: 'R. Vimala Priya BE',
+        nameTamil: 'ர.விமலா பிரியா BE',
+        designation: 'Master',
+        designationTamil: 'யோகா குரு',
+        districtId: 'chengalpattu',
+        districtName: 'Chengalpattu',
+        photoUrl: cglM4Photo,
+        // photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
+        beltRank: 'National Gold Medalist',
+        experienceYears: 10,
+        
+        phone: '+91 94442 88901',
+        email: 'vijay.secretary.cgl@tn-silambam.org',
+        address: 'GST Road, Maraimalai Nagar',
+        achievements: [
+          'National Gold Medalist'
+        ]
+      },
+      {
+      id: 'cgl-m3',
+        name: 'K. Keerthika',
+        nameTamil: 'K.கீர்த்திகா',
+        designation: 'Instructor',
+        designationTamil: 'பயிற்றுவிப்பாளர்',
+        districtId: 'chengalpattu',
+        districtName: 'Chengalpattu',
+        photoUrl: cglM5Photo,
+        // photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
+        beltRank: 'National Gold Medalist',
+        experienceYears: 7,
+        
+        phone: '+91 94442 88901',
+        email: 'vijay.secretary.cgl@tn-silambam.org',
+        address: 'GST Road, Maraimalai Nagar',
+        achievements: [
+          
+        ]
+      },
+      {
+        id: 'cgl-m3',
+        name: 'Manudesh VijayKumar',
+        nameTamil: 'Manudesh VijayKumar',
+        designation: 'The Star Student',
+        designationTamil: 'சிறந்த மாணவர்',
+        districtId: 'chengalpattu',
+        districtName: 'Chengalpattu',
+        photoUrl: cglM6Photo,
+        // photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
+        beltRank: 'National Gold Medalist',
+        experienceYears: 9,
+        
+        phone: '+91 94442 88901',
+        email: 'vijay.secretary.cgl@tn-silambam.org',
+        address: 'GST Road, Maraimalai Nagar',
+        achievements: [
+          
+        ]
       }
-      // {
-      //   id: 'cgl-m3',
-      //   name: 'Master R. Anbarasan',
-      //   nameTamil: 'மாஸ்டர் R. அன்பரசன்',
-      //   designation: 'Joint Secretary',
-      //   designationTamil: 'இணைச் செயலாளர்',
-      //   districtId: 'chengalpattu',
-      //   districtName: 'Chengalpattu',
-      //   photoUrl: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80',
-      //   beltRank: '5th Dan Black Belt',
-      //   experienceYears: 18,
-      //   academyName: 'Mamallan Silambam Academy',
-      //   phone: '+91 98840 56789',
-      //   email: 'anbarasan.cgl@tn-silambam.org',
-      //   address: 'ECR Road, Mahabalipuram',
-      //   achievements: [
-      //     'Specialist in Kuravanchi & Double Stick Alangaram',
-      //     'Chengalpattu District Best Coach Award 2024'
-      //   ]
-      // },
-      // {
-      //   id: 'cgl-m4',
-      //   name: 'Master M. Soundararajan',
-      //   nameTamil: 'மாஸ்டர் M. சௌந்தரராஜன்',
-      //   designation: 'District Treasurer',
-      //   designationTamil: 'மாவட்டப் பொருளாளர்',
-      //   districtId: 'chengalpattu',
-      //   districtName: 'Chengalpattu',
-      //   photoUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80',
-      //   beltRank: '5th Dan Black Belt',
-      //   experienceYears: 19,
-      //   academyName: 'Palar Silambam Sangam',
-      //   phone: '+91 97900 11223',
-      //   email: 'soundar.treasurer@tn-silambam.org',
-      //   address: 'Tambaram East Boundary, Chengalpattu Border',
-      //   achievements: ['Managing 32 Affiliated Clubs in Chengalpattu', 'National Bronze Medalist 2010']
-      // },
-      // {
-      //   id: 'cgl-m5',
-      //   name: 'Master T. Selvi',
-      //   nameTamil: 'மாஸ்டர் T. செல்வி',
-      //   designation: 'Women Wing Coordinator & Senior Master',
-      //   designationTamil: 'மகளிர் அணி ஒருங்கிணைப்பாளர்',
-      //   districtId: 'chengalpattu',
-      //   districtName: 'Chengalpattu',
-      //   photoUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80',
-      //   beltRank: '5th Dan Black Belt',
-      //   experienceYears: 16,
-      //   academyName: 'Penmaie Veeram Silambam School',
-      //   phone: '+91 96001 88776',
-      //   email: 'selvi.womenwing@tn-silambam.org',
-      //   address: 'Vandalur Gate, Chengalpattu',
-      //   achievements: ['Trained over 1,200 female self-defense student practitioners', 'International Demonstration Gold Medalist']
-      // },
-      // {
-      //   id: 'cgl-m6',
-      //   name: 'Master P. Murugesan',
-      //   nameTamil: 'மாஸ்டர் P. முருகேசன்',
-      //   designation: 'Technical Director & Chief Referee',
-      //   designationTamil: 'தொழில்நுட்ப இயக்குநர்',
-      //   districtId: 'chengalpattu',
-      //   districtName: 'Chengalpattu',
-      //   photoUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80',
-      //   beltRank: '6th Dan Black Belt',
-      //   experienceYears: 24,
-      //   academyName: 'Chola Silambam Training Center',
-      //   phone: '+91 94431 77654',
-      //   email: 'murugesan.tech@tn-silambam.org',
-      //   address: 'Guduvanchery Central, Chengalpattu',
-      //   achievements: ['Chief Technical Evaluator for Dan Grading', 'Published Silambam Manual on Kambu Sandai Rules']
-      // }
     ]
   },
   {
@@ -145,13 +204,18 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Chennai',
     nameTamil: 'சென்னை',
     code: 'CHN',
-    heroBannerImage: 'https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Chennai Capital District Silambam Association Officials and State Champions',
+    heroBannerImage: chennaiLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Dey.sandip',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:MGR_Memorial,_Marina_Beach.jpg',
+      license: 'CC BY-SA 4.0'
+    },
+    groupPhotoCaption: 'MGR Memorial, Marina Beach, Chennai',
     description: 'Capital district headquarters leading urban Silambam academies, university championships, and national delegation selections.',
     descriptionTamil: 'தலைநகர் மாவட்ட சிலம்ப சங்கம். நகர்ப்புற பயிற்சி மையங்கள் மற்றும் தேசிய போட்டிகளுக்கான பயிற்சிகள்.',
     headquarters: 'Jawaharlal Nehru Stadium Complex, Periamet, Chennai 600003',
-    contactPerson: 'Master V. Manikandan Asan',
-    contactPhone: '+91 98410 99887',
+    contactPerson: 'Dr. Rubesh Sundaram',
+    contactPhone: '',
     email: 'chennai@tn-silambam.org',
     mastersCount: 24,
     clubsCount: 48,
@@ -159,55 +223,72 @@ export const INITIAL_DISTRICTS: District[] = [
     establishedYear: 1985,
     masters: [
       {
-        id: 'chn-m1',
-        name: 'Master V. Manikandan Asan',
-        nameTamil: 'மாஸ்டர் V. மணிகண்டன் ஆசான்',
-        designation: 'District President',
-        designationTamil: 'மாவட்டத் தலைவர்',
+        id: 'chn-pdf-rubesh',
+        name: 'Dr. Rubesh Sundaram',
+        nameTamil: '',
+        designation: 'Secretary',
+        designationTamil: '',
         districtId: 'chennai',
         districtName: 'Chennai',
-        photoUrl: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80',
-        beltRank: '7th Dan Black Belt',
-        experienceYears: 28,
-        
-        phone: '+91 98410 99887',
-        email: 'manikandan.chn@tn-silambam.org',
-        address: 'Mylapore, Chennai',
-        achievements: ['National Championship Coach 2018-2024', 'Recognized by SDAT Tamil Nadu']
+        photoUrl: '',
+        beltRank: 'Not listed',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: '',
+        achievements: [],
+        isVerified: false
       },
       {
-        id: 'chn-m2',
-        name: 'Master K. Baskaran',
-        nameTamil: 'மாஸ்டர் K. பாஸ்கரன்',
-        designation: 'General Secretary',
-        designationTamil: 'பொதுச் செயலாளர்',
+        id: 'chn-pdf-vinoth',
+        name: 'Dr. V. Vinoth Kumar',
+        nameTamil: '',
+        designation: 'Joint Secretary',
+        designationTamil: '',
         districtId: 'chennai',
         districtName: 'Chennai',
-        photoUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80',
-        beltRank: '6th Dan Black Belt',
-        experienceYears: 21,
-        
-        phone: '+91 98402 11223',
-        email: 'baskaran.chn@tn-silambam.org',
-        address: 'T. Nagar, Chennai',
-        achievements: ['Organized Chennai Beach Silambam Fest', 'Inter-School Tournament Director']
+        photoUrl: chennaiVinothPhoto,
+        beltRank: 'Not listed',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: '',
+        achievements: [],
+        isVerified: false
       },
       {
-        id: 'chn-m3',
-        name: 'Master S. Revathi',
-        nameTamil: 'மாஸ்டர் S. ரேவதி',
-        designation: 'Women Wing President & Senior Coach',
-        designationTamil: 'மகளிர் அணித் தலைவர்',
+        id: 'chn-pdf-elavarasan',
+        name: 'Elavarasan S',
+        nameTamil: '',
+        designation: 'Technical Director',
+        designationTamil: '',
         districtId: 'chennai',
         districtName: 'Chennai',
-        photoUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80',
-        beltRank: '5th Dan Black Belt',
-        experienceYears: 17,
-        
-        phone: '+91 97890 33445',
-        email: 'revathi.chn@tn-silambam.org',
-        address: 'Anna Nagar, Chennai',
-        achievements: ['State Gold Medalist in Surul Vaal', 'Self-Defense Workshop Trainer for Colleges']
+        photoUrl: chennaiElavarasanPhoto,
+        beltRank: 'Not listed',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: '',
+        achievements: [],
+        isVerified: false
+      },
+      {
+        id: 'chn-pdf-dhatchanamoorthy',
+        name: 'Dhatchanamoorthy M',
+        nameTamil: '',
+        designation: 'Treasurer',
+        designationTamil: '',
+        districtId: 'chennai',
+        districtName: 'Chennai',
+        photoUrl: chennaiDhatchanamoorthyPhoto,
+        beltRank: 'Not listed',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: '',
+        achievements: [],
+        isVerified: false
       }
     ]
   },
@@ -216,8 +297,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Coimbatore',
     nameTamil: 'கோயம்புத்தூர்',
     code: 'CBE',
-    heroBannerImage: 'https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Coimbatore Western Ghats Silambam Federation Masters & Athletes Assembly',
+    heroBannerImage: coimbatoreLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Kamesh kumar',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Marudhamalai_Murugan_Temple,_Coimbatore.jpg',
+      license: 'CC BY 2.0'
+    },
+    groupPhotoCaption: 'Marudhamalai Murugan Temple, Coimbatore',
     description: 'Western Tamil Nadu martial arts stronghold renowned for traditional Kambu Sandai power fencing and youth training centers.',
     descriptionTamil: 'மேற்கு மண்டல சிலம்ப பாரம்பரிய மையம். கொங்கு நாட்டின் முன்னணி சிலம்ப ஆசான்கள்.',
     headquarters: 'Nehru Stadium Sports Complex, Coimbatore 641018',
@@ -270,35 +356,103 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Erode',
     nameTamil: 'ஈரோடு',
     code: 'ERD',
-    heroBannerImage: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Erode District Silambam Association Executive Committee and Referee Panel',
-    description: 'Bhavani river valley Silambam association upholding traditional Kuruvanji and Tukkar staff fighting styles.',
-    descriptionTamil: 'ஈரோடு மாவட்ட சிலம்பக் குழு. பாரம்பரிய குளுவன்ஜி மற்றும் துக்கர் முறை பயிற்சி பாசறை.',
-    headquarters: 'VOC Park Stadium, Erode 638001',
-    contactPerson: 'Master M. Ganesan',
-    contactPhone: '+91 98430 55667',
-    email: 'erode@tn-silambam.org',
-    mastersCount: 14,
-    clubsCount: 22,
-    studentCount: 1100,
-    establishedYear: 2001,
+    heroBannerImage: erodeBhavaniTemplePhoto,
+    heroImageCredit: {
+      attribution: 'பா. ஜம்புலிங்கம்',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bhavani_sangamesvarar_temple_amman_shrine4.jpg',
+      license: 'CC BY-SA 4.0'
+    },
+    groupPhotoCaption: 'Bhavani Sangameswarar Temple, Erode',
+    description: 'Erode District Silambam Committee office bearers and masters.',
+    descriptionTamil: 'ஈரோடு மாவட்ட தமிழ்நாடு சிலம்பம் கமிட்டி நிர்வாகிகள் மற்றும் ஆசான்கள்.',
+    headquarters: 'Erode District, Tamil Nadu',
+    contactPerson: 'S. S. Mohana Sundaram',
+    contactPhone: '',
+    email: '',
+    mastersCount: 5,
+    clubsCount: null,
+    studentCount: null,
+    establishedYear: null,
     masters: [
       {
         id: 'erd-m1',
-        name: 'Master M. Ganesan Asan',
-        nameTamil: 'மாஸ்டர் M. கணேசன் ஆசான்',
-        designation: 'District President',
-        designationTamil: 'மாவட்டத் தலைவர்',
+        name: 'S. S. Mohana Sundaram',
+        nameTamil: 'S. S. மோகன சுந்தரம்',
+        designation: 'District Secretary & National Silambam Association Vice President',
+        designationTamil: 'மாவட்டச் செயலாளர், தமிழ்நாடு சிலம்பம் கமிட்டி; துணைத் தலைவர், தேசிய சிலம்பம் அசோசியேஷன்',
         districtId: 'erode',
         districtName: 'Erode',
-        photoUrl: 'https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=600&q=80',
-        beltRank: '6th Dan Black Belt',
-        experienceYears: 26,
-        
-        phone: '+91 98430 55667',
-        email: 'ganesan.erd@tn-silambam.org',
-        address: 'Bhavani Main Road, Erode',
-        achievements: ['Bhavani Traditional Arts Pioneer', '3-time State Gold Medalist']
+        photoUrl: erodeMohanaSundaramPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Erode, Tamil Nadu',
+        achievements: ['Vice President, National Silambam Association']
+      },
+      {
+        id: 'erd-m2',
+        name: 'C. Kanagaraj',
+        nameTamil: 'C. கனகராஜ்',
+        designation: 'District President',
+        designationTamil: 'ஈரோடு மாவட்டத் தலைவர், தமிழ்நாடு சிலம்பம் கமிட்டி',
+        districtId: 'erode',
+        districtName: 'Erode',
+        photoUrl: erodeKanagarajPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Erode, Tamil Nadu',
+        achievements: ['Erode District President, Tamil Nadu Silambam Committee']
+      },
+      {
+        id: 'erd-m3',
+        name: 'Dineshraj',
+        nameTamil: 'தினேஷ்ராஜ்',
+        designation: 'Master',
+        designationTamil: 'ஆசான்',
+        districtId: 'erode',
+        districtName: 'Erode',
+        photoUrl: erodeDineshrajPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Erode, Tamil Nadu',
+        achievements: []
+      },
+      {
+        id: 'erd-m4',
+        name: 'Balamurugan',
+        nameTamil: 'பாலமுருகன்',
+        designation: 'Master',
+        designationTamil: 'ஆசான்',
+        districtId: 'erode',
+        districtName: 'Erode',
+        photoUrl: erodeBalamuruganPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Erode, Tamil Nadu',
+        achievements: []
+      },
+      {
+        id: 'erd-m5',
+        name: 'Gopinath',
+        nameTamil: 'கோபிநாத்',
+        designation: 'Master',
+        designationTamil: 'ஆசான்',
+        districtId: 'erode',
+        districtName: 'Erode',
+        photoUrl: erodeGopinathPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Erode, Tamil Nadu',
+        achievements: []
       }
     ]
   },
@@ -307,8 +461,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Kanchipuram',
     nameTamil: 'காஞ்சிபுரம்',
     code: 'KPM',
-    heroBannerImage: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Kanchipuram Temple City Silambam Masters & Heritage Martial Arts Delegation',
+    heroBannerImage: kanchipuramLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Pinakpani',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ekambareswarar_Temple_at_night_in_Kanchipuram_01.jpg',
+      license: 'CC BY 4.0'
+    },
+    groupPhotoCaption: 'Ekambareswarar Temple, Kanchipuram',
     description: 'Historical Pallava Kingdom center keeping classical temple martial arts traditions and staff choreography vibrant.',
     descriptionTamil: 'பல்லவ நாட்டின் வரலாற்றுச் சிறப்புமிக்க சிலம்ப சங்கம். கோயில் கலை சிலம்ப பயிற்சிகள்.',
     headquarters: 'Kamatchi Amman Kovil Sannathi, Kanchipuram 631502',
@@ -344,35 +503,55 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Karur',
     nameTamil: 'கரூர்',
     code: 'KRR',
-    heroBannerImage: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Karur District Silambam Committee Officers and Youth Martial Artists',
-    description: 'Amaravathi riverfront Silambam center fostering junior talents, district tournaments and rural school outreach.',
-    descriptionTamil: 'அமராவதி ஆற்றங்கரை சிலம்ப சங்கம். கிராமப்புற பள்ளி மாணவர் சிலம்ப பயிற்றுவிப்பு.',
-    headquarters: 'Collectorate Campus, Karur 639002',
-    contactPerson: 'Master T. Loganathan',
-    contactPhone: '+91 94433 22110',
-    email: 'karur@tn-silambam.org',
-    mastersCount: 12,
+    heroBannerImage: karurLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Lakshana Ramasamy',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Karur_Kalyana_Pasupatheeswaran_temple.jpg',
+      license: 'CC0'
+    },
+    groupPhotoCaption: 'Kalyana Pasupatheeswarar Temple, Karur',
+    description: 'Karnan Silambam Academy represents the Karur district Silambam administration and promotes traditional martial arts training.',
+    descriptionTamil: 'கர்னன் சிலம்ப அகாடமி கரூர் மாவட்ட சிலம்ப நிர்வாகத்தையும் பாரம்பரிய கலைப் பயிற்சிகளையும் முன்னெடுக்கிறது.',
+    headquarters: 'Karnan Silambam Academy, Karur, Tamil Nadu',
+    contactPerson: 'S. S. Kajindiran',
+    contactPhone: '',
+    email: '',
+    mastersCount: 2,
     clubsCount: 19,
     studentCount: 880,
     establishedYear: 2004,
     masters: [
       {
         id: 'krr-m1',
-        name: 'Master T. Loganathan Asan',
-        nameTamil: 'மாஸ்டர் T. லோகநாதன் ஆசான்',
+        name: 'S. S. Kajindiran',
+        nameTamil: 'S. S. கஜிந்திரன்',
         designation: 'District President',
         designationTamil: 'மாவட்டத் தலைவர்',
         districtId: 'karur',
         districtName: 'Karur',
-        photoUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
-        beltRank: '6th Dan Black Belt',
-        experienceYears: 23,
-        
-        phone: '+91 94433 22110',
-        email: 'loganathan.krr@tn-silambam.org',
-        address: 'Kovai Road, Karur',
-        achievements: ['Rural Youth Sports Development Award', 'Trainer for 25 State Champions']
+        photoUrl: karurKajindiranPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Karnan Silambam Academy, Karur, Tamil Nadu',
+        achievements: ['President of Karnan Silambam Academy, Karur']
+      },
+      {
+        id: 'krr-m2',
+        name: 'M. Karthikeyan',
+        nameTamil: 'M. கார்த்திகேயன்',
+        designation: 'General Secretary',
+        designationTamil: 'பொது செயலாளர்',
+        districtId: 'karur',
+        districtName: 'Karur',
+        photoUrl: karurKarthikeyanPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Karnan Silambam Academy, Karur, Tamil Nadu',
+        achievements: ['General Secretary of Karnan Silambam Academy, Karur']
       }
     ]
   },
@@ -381,8 +560,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Madurai',
     nameTamil: 'மதுரை',
     code: 'MDU',
-    heroBannerImage: 'https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Madurai Cultural Capital Silambam Sangam Grandmasters & Traditional Asan Delegation',
+    heroBannerImage: maduraiLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Bernard Gagnon',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gopuram_Madurai.jpg',
+      license: 'CC BY-SA 3.0'
+    },
+    groupPhotoCaption: 'Meenakshi Temple Gopuram, Madurai',
     description: 'The ancient Pandya capital and world spiritual heartland of classical Silambam, Kutthu Varisai, and Surul Vaal expertise.',
     descriptionTamil: 'பாண்டிய நாட்டின் வரலாற்று தொட்டில். தமிழ் கலாச்சார தலைநகரின் முதன்மை சிலம்ப சங்கம்.',
     headquarters: 'Race Course Stadium, Madurai 625002',
@@ -440,35 +624,71 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Namakkal',
     nameTamil: 'நாமக்கல்',
     code: 'NMK',
-    heroBannerImage: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Namakkal Fort District Silambam Association Officers & Coach Panel',
-    description: 'Anjaneyar Fort city association specializing in Kolli Hills endurance training and stick spinning agility.',
-    descriptionTamil: 'நாமக்கல் கோட்டை நகர சிலம்ப சங்கம். கொல்லிமலை வனப்பகுதி பாரம்பரியப் பயிற்சிகள்.',
-    headquarters: 'Sports Council Complex, Namakkal 637001',
-    contactPerson: 'Master S. Periasamy',
-    contactPhone: '+91 98432 11990',
-    email: 'namakkal@tn-silambam.org',
-    mastersCount: 13,
+    heroBannerImage: namakkalLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Ssriram mt',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Namakkal_Fort_(7).jpg',
+      license: 'CC BY-SA 4.0'
+    },
+    groupPhotoCaption: 'Namakkal Fort',
+    description: 'Parasuram Silambam Academy represents the Namakkal district administration and promotes traditional Silambam training.',
+    descriptionTamil: 'பரசுராம் சிலம்ப அகாடமி நாமக்கல் மாவட்ட சிலம்ப நிர்வாகத்தையும் பாரம்பரிய சிலம்பப் பயிற்சிகளையும் முன்னெடுக்கிறது.',
+    headquarters: 'Parasuram Silambam Academy, Namakkal, Tamil Nadu',
+    contactPerson: 'S. Sekar',
+    contactPhone: '',
+    email: '',
+    mastersCount: 3,
     clubsCount: 20,
     studentCount: 920,
     establishedYear: 2002,
     masters: [
       {
         id: 'nmk-m1',
-        name: 'Master S. Periasamy Asan',
-        nameTamil: 'மாஸ்டர் S. பெரியசாமி ஆசான்',
+        name: 'S. Sekar',
+        nameTamil: 'S. சேகர்',
         designation: 'District President',
         designationTamil: 'மாவட்டத் தலைவர்',
         districtId: 'namakkal',
         districtName: 'Namakkal',
-        photoUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80',
-        beltRank: '6th Dan Black Belt',
-        experienceYears: 24,
-        
-        phone: '+91 98432 11990',
-        email: 'periasamy.nmk@tn-silambam.org',
-        address: 'Salem Road, Namakkal',
-        achievements: ['State Level Best Coach Award 2021', 'Kolli Hills Traditional Arts Promoter']
+        photoUrl: namakkalSekarPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Parasuram Silambam Academy, Namakkal, Tamil Nadu',
+        achievements: ['President of Parasuram Silambam Academy, Namakkal']
+      },
+      {
+        id: 'nmk-m2',
+        name: 'S. S. Kajindiran',
+        nameTamil: 'S. S. கஜிந்திரன்',
+        designation: 'General Secretary',
+        designationTamil: 'பொதுச் செயலாளர்',
+        districtId: 'namakkal',
+        districtName: 'Namakkal',
+        photoUrl: namakkalKajindiranPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Parasuram Silambam Academy, Namakkal, Tamil Nadu',
+        achievements: ['General Secretary of Parasuram Silambam Academy, Namakkal']
+      },
+      {
+        id: 'nmk-m3',
+        name: 'M. Karthikeyan',
+        nameTamil: 'M. கார்த்திகேயன்',
+        designation: 'Treasurer',
+        designationTamil: 'பொருளாளர்',
+        districtId: 'namakkal',
+        districtName: 'Namakkal',
+        photoUrl: namakkalKarthikeyanPhoto,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Parasuram Silambam Academy, Namakkal, Tamil Nadu',
+        achievements: ['Treasurer of Parasuram Silambam Academy, Namakkal']
       }
     ]
   },
@@ -477,8 +697,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Nilgiris',
     nameTamil: 'நீலகிரி',
     code: 'NLG',
-    heroBannerImage: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Nilgiris Hill District Silambam Association Officers and Tribal Youth Athletes',
+    heroBannerImage: nilgirisLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Timothy A. Gonsalves',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Arts_College_Hill_Ooty_Nilgiris_Mar21_A7C_00188.jpg',
+      license: 'CC BY-SA 4.0'
+    },
+    groupPhotoCaption: 'Doddabetta Peak and Ooty, Nilgiris',
     description: 'High altitude mountain district Silambam training hub promoting stamina, high-elevation agility, and hill region youth tournaments.',
     descriptionTamil: 'நீலகிரி மலை மாவட்ட சிலம்ப சங்கம். மலைவாழ் இளைஞர்களுக்கான சிலம்பப் பயிற்சி முகாம்.',
     headquarters: 'HADAP Campus, Ooty, Nilgiris 643001',
@@ -514,8 +739,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Pudukkottai',
     nameTamil: 'புதுக்கோட்டை',
     code: 'PDK',
-    heroBannerImage: 'https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Pudukkottai Royal District Silambam Association Executive Board Photo',
+    heroBannerImage: pudukkottaiLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'R. K. Lakshmi',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:N-TN-C166_Rock_cut_Jain_Temple_Sittannavasal_Pudukkottai.jpg',
+      license: 'CC BY-SA 4.0'
+    },
+    groupPhotoCaption: 'Sittannavasal Rock-cut Jain Temple, Pudukkottai',
     description: 'Royal Thondaiman heritage district known for ancient weapons preservation including Maan Kombu, Knife Defense, and Surul Vaal.',
     descriptionTamil: 'தொண்டைமான் சமஸ்தான சிலம்ப சங்கம். மான் கொம்பு மற்றும் சுருள்வாள் கலைப் பாதுகாப்பு.',
     headquarters: 'Sports Authority Complex, Pudukkottai 622001',
@@ -551,8 +781,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Salem',
     nameTamil: 'சேலம்',
     code: 'SLM',
-    heroBannerImage: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Salem Mango City Silambam Association Committee and District Referees',
+    heroBannerImage: salemLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Reshmamohamed',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Mettur_dam_salem.jpg',
+      license: 'CC0'
+    },
+    groupPhotoCaption: 'Mettur Dam, Salem',
     description: 'Central Tamil Nadu sports hub conducting annual inter-district championships, referee clinics, and belt rank grading.',
     descriptionTamil: 'மத்திய மண்டல சிலம்ப தலைமையகம். நடுவர் ஆலோசனைக் கூட்டங்கள் மற்றும் தகுதிப் தேர்வுகள்.',
     headquarters: 'Mahatma Gandhi Stadium, Salem 636007',
@@ -588,8 +823,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Virudhunagar',
     nameTamil: 'விருதுநகர்',
     code: 'VDN',
-    heroBannerImage: 'https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Virudhunagar District Silambam Association Officers and Champions',
+    heroBannerImage: virudhunagarLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Gauthaman',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Andal_Temple.jpg',
+      license: 'Public domain'
+    },
+    groupPhotoCaption: 'Andal Temple, Srivilliputhur, Virudhunagar',
     description: 'Southern district renowned for Kamarajar heritage, intense physical conditioning, and traditional stick rotation speed.',
     descriptionTamil: 'தென்மண்டல சிலம்ப சங்கம். அதிவேக கம்பு சுழற்சி மற்றும் உடல்திறன் பயிற்சி பாசறை.',
     headquarters: 'Kamarajar District Sports Complex, Virudhunagar 626001',
@@ -625,35 +865,231 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Thiruvallur',
     nameTamil: 'திருவள்ளூர்',
     code: 'TLR',
-    heroBannerImage: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Thiruvallur District Silambam Committee Committee Board and Master Faculty',
-    description: 'Northern border district named after Saint Thiruvalluvar, promoting school curriculum integration and discipline.',
-    descriptionTamil: 'திருவள்ளுவர் நற்பெயர் தாங்கிய சிலம்ப சங்கம். பள்ளிப் பருவ சிலம்பக் கல்வி வளர்ச்சி.',
-    headquarters: 'JND Stadium Complex, Thiruvallur 602001',
-    contactPerson: 'Master D. Jayachandran',
-    contactPhone: '+91 98403 44556',
-    email: 'thiruvallur@tn-silambam.org',
-    mastersCount: 17,
+    heroBannerImage: thiruvallurLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'Sivanantham Govindan',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Subramaniya_Swamy_Temple,_Tiruttani.jpg',
+      license: 'CC BY-SA 4.0'
+    },
+    groupPhotoCaption: 'Subramaniya Swamy Temple, Tiruttani',
+    description: 'Official Thiruvallur District Silambam Committee directory with district office bearers and committee members.',
+    descriptionTamil: 'திருவள்ளூர் மாவட்ட சிலம்பக் குழுவின் அதிகாரப்பூர்வ நிர்வாக மற்றும் குழு உறுப்பினர் விவரங்கள்.',
+    headquarters: 'Thiruvallur District Silambam Committee, Tamil Nadu',
+    contactPerson: 'Dr. S. Raja',
+    contactPhone: '',
+    email: '',
+    mastersCount: 13,
     clubsCount: 29,
     studentCount: 1400,
     establishedYear: 1999,
     masters: [
       {
         id: 'tlr-m1',
-        name: 'Master D. Jayachandran Asan',
-        nameTamil: 'மாஸ்டர் D. ஜெயச்சந்திரன் ஆசான்',
+        name: 'Dr. S. Raja',
+        nameTamil: 'டாக்டர் S. ராஜா',
         designation: 'District President',
         designationTamil: 'மாவட்டத் தலைவர்',
         districtId: 'thiruvallur',
         districtName: 'Thiruvallur',
-        photoUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80',
-        beltRank: '7th Dan Black Belt',
-        experienceYears: 28,
-        
-        phone: '+91 98403 44556',
-        email: 'jayachandran.tlr@tn-silambam.org',
-        address: 'JN Road, Thiruvallur',
-        achievements: ['School Curriculum Silambam Promoter', 'National Referee Certification Board Member']
+        photoUrl: thiruvallurM1Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m2',
+        name: 'J. Rajini',
+        nameTamil: 'J. ரஜினி',
+        designation: 'District Secretary',
+        designationTamil: 'மாவட்டச் செயலாளர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM2Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m3',
+        name: 'M. Baskar',
+        nameTamil: 'M. பாஸ்கர்',
+        designation: 'Treasurer',
+        designationTamil: 'பொறுளாளர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM3Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m4',
+        name: 'Dr. N. Sangeetha',
+        nameTamil: 'Dr. N. சங்கீதா',
+        designation: 'Joint Secretary',
+        designationTamil: 'இணைச் செயலாளர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM4Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m5',
+        name: 'M. Raja',
+        nameTamil: 'M. ராஜா',
+        designation: 'Technical Director',
+        designationTamil: 'தொழில்நுட்ப இயக்குநர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM5Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m6',
+        name: 'C. Selvaraj',
+        nameTamil: 'C. செல்வராஜ்',
+        designation: 'Committee Chairman',
+        designationTamil: 'குழுத் தலைவர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM6Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m7',
+        name: 'M. Raja',
+        nameTamil: 'M. ராஜா',
+        designation: 'Committee Member',
+        designationTamil: 'குழு உறுப்பினர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM7Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m8',
+        name: 'C. Selvaraj',
+        nameTamil: 'C. செல்வராஜ்',
+        designation: 'Committee Member',
+        designationTamil: 'குழு உறுப்பினர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM8Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m9',
+        name: 'N. Poobalan',
+        nameTamil: 'N. பூபாலன்',
+        designation: 'Committee Member',
+        designationTamil: 'குழு உறுப்பினர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM9Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m10',
+        name: 'R. Karthik',
+        nameTamil: 'R. கார்த்திக்',
+        designation: 'Committee Member',
+        designationTamil: 'குழு உறுப்பினர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM10Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m11',
+        name: 'N. Saranraj',
+        nameTamil: 'N. சரண்ராஜ்',
+        designation: 'Committee Member',
+        designationTamil: 'குழு உறுப்பினர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM11Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m12',
+        name: 'S. Deepak',
+        nameTamil: 'S. தீபக்',
+        designation: 'Committee Member',
+        designationTamil: 'குழு உறுப்பினர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM12Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
+      },
+      {
+        id: 'tlr-m13',
+        name: 'S. Dinesh',
+        nameTamil: 'S. தினேஷ்',
+        designation: 'Committee Member',
+        designationTamil: 'குழு உறுப்பினர்',
+        districtId: 'thiruvallur',
+        districtName: 'Thiruvallur',
+        photoUrl: thiruvallurM13Photo,
+        beltRank: '',
+        experienceYears: 0,
+        phone: '',
+        email: '',
+        address: 'Thiruvallur, Tamil Nadu',
+        achievements: ['Thiruvallur District Silambam Committee']
       }
     ]
   },
@@ -662,8 +1098,13 @@ export const INITIAL_DISTRICTS: District[] = [
     name: 'Tirunelveli',
     nameTamil: 'திருநெல்வேலி',
     code: 'TNV',
-    heroBannerImage: 'https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1600&q=80',
-    groupPhotoCaption: 'Tirunelveli Thamirabarani Silambam Sangam Senior Asans and Combat Referees',
+    heroBannerImage: tirunelveliLandmarkPhoto,
+    heroImageCredit: {
+      attribution: 'arunpnair',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Tirunelveli_Nellaiappar_Temple_1.jpg',
+      license: 'CC BY 2.0'
+    },
+    groupPhotoCaption: 'Nellaiappar Temple Gopuram, Tirunelveli',
     description: 'Deep southern martial arts heartland famous for Thamirabarani river valley Kalari-Silambam fusion and Velkambu expertise.',
     descriptionTamil: 'தாமிரபரணி ஆற்றங்கரை நெல்லை சிலம்ப சங்கம். பாரம்பரிய வேல்கம்பு மற்றும் களரி பயிற்சி பாசறை.',
     headquarters: 'VOC Stadium, Palayamkottai, Tirunelveli 627002',

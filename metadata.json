@@ -1,5 +1,5 @@
 {
-  "name": "TamilNadu Silambam Committee",
+  "name": "Tamil Nadu Silambam Committee",
   "description": "Official state website for TamilNadu Silambam Committee (TSC), affiliated with SAI, ISC and ECOSOC UN, featuring 14 district association details, master directories, and martial arts event registrations.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

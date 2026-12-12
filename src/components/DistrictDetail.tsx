@@ -79,7 +79,7 @@ export const DistrictDetail: React.FC<DistrictDetailProps> = ({
         <div className="relative h-72 md:h-96 w-full overflow-hidden bg-[#0c0c0c]">
           <img
             src={district.heroBannerImage}
-            alt={`${district.name} District Silambam Group Banner`}
+            alt={`${district.name} District banner`}
             className="w-full h-full object-cover object-center filter brightness-90 hover:scale-105 transition-transform duration-700"
             referrerPolicy="no-referrer"
           />
@@ -96,9 +96,21 @@ export const DistrictDetail: React.FC<DistrictDetailProps> = ({
           </div>
 
           {/* Group Photo Caption Bar at Bottom of Banner */}
-          <div className="absolute bottom-4 left-4 right-4 bg-[#111111]/90 backdrop-blur-md p-3 rounded-xl border border-orange-900/40 shadow-lg text-xs md:text-sm text-orange-200/90 font-serif italic flex items-center gap-2">
-            <span className="inline-block w-2.5 h-2.5 rounded-full bg-orange-500 shrink-0"></span>
-            <span>{district.groupPhotoCaption}</span>
+          <div className="absolute bottom-4 left-4 right-4 bg-[#111111]/90 backdrop-blur-md p-3 rounded-xl border border-orange-900/40 shadow-lg text-xs md:text-sm text-orange-200/90 font-serif italic flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <span className="inline-block w-2.5 h-2.5 rounded-full bg-orange-500 shrink-0"></span>
+              <span>{district.groupPhotoCaption}</span>
+            </div>
+            {district.heroImageCredit && (
+              <a
+                href={district.heroImageCredit.sourceUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="text-[9px] text-white/70 hover:text-white text-right shrink-0"
+              >
+                Photo: {district.heroImageCredit.attribution} · {district.heroImageCredit.license}
+              </a>
+            )}
           </div>
         </div>
 
@@ -126,14 +138,18 @@ export const DistrictDetail: React.FC<DistrictDetailProps> = ({
               </span>
               <p className="text-sm font-bold text-white font-serif">{district.contactPerson}</p>
               <div className="mt-2 space-y-1 text-xs text-slate-300">
-                <a href={`tel:${district.contactPhone}`} className="flex items-center gap-2 text-orange-400 hover:underline">
-                  <Phone className="w-3.5 h-3.5" />
-                  <span>{district.contactPhone}</span>
-                </a>
-                <a href={`mailto:${district.email}`} className="flex items-center gap-2 text-slate-300 hover:underline">
-                  <Mail className="w-3.5 h-3.5 text-orange-400" />
-                  <span className="truncate">{district.email}</span>
-                </a>
+                {district.contactPhone && (
+                  <a href={`tel:${district.contactPhone}`} className="flex items-center gap-2 text-orange-400 hover:underline">
+                    <Phone className="w-3.5 h-3.5" />
+                    <span>{district.contactPhone}</span>
+                  </a>
+                )}
+                {district.email && (
+                  <a href={`mailto:${district.email}`} className="flex items-center gap-2 text-slate-300 hover:underline">
+                    <Mail className="w-3.5 h-3.5 text-orange-400" />
+                    <span className="truncate">{district.email}</span>
+                  </a>
+                )}
               </div>
             </div>
           </div>
@@ -142,22 +158,26 @@ export const DistrictDetail: React.FC<DistrictDetailProps> = ({
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-6">
             <div className="bg-[#0c0c0c] p-4 rounded-xl border border-orange-900/30 text-center">
               <Award className="w-6 h-6 text-orange-500 mx-auto mb-1" />
-              <div className="text-2xl font-bold text-white font-serif italic">{district.masters.length}</div>
+              <div className="text-2xl font-bold text-white font-serif italic">
+                {district.masters.filter((master) => master.isVerified !== false).length}
+              </div>
               <div className="text-[10px] text-orange-200/50 uppercase tracking-widest font-bold">Certified Masters</div>
             </div>
             <div className="bg-[#0c0c0c] p-4 rounded-xl border border-orange-900/30 text-center">
               <Building className="w-6 h-6 text-orange-400 mx-auto mb-1" />
-              <div className="text-2xl font-bold text-white font-serif italic">{district.clubsCount}</div>
+              <div className="text-2xl font-bold text-white font-serif italic">{district.clubsCount ?? '—'}</div>
               <div className="text-[10px] text-orange-200/50 uppercase tracking-widest font-bold">Affiliated Clubs</div>
             </div>
             <div className="bg-[#0c0c0c] p-4 rounded-xl border border-orange-900/30 text-center">
               <Users className="w-6 h-6 text-orange-300 mx-auto mb-1" />
-              <div className="text-2xl font-bold text-white font-serif italic">{district.studentCount}+</div>
+              <div className="text-2xl font-bold text-white font-serif italic">
+                {district.studentCount === null ? '—' : `${district.studentCount}+`}
+              </div>
               <div className="text-[10px] text-orange-200/50 uppercase tracking-widest font-bold">Registered Athletes</div>
             </div>
             <div className="bg-[#0c0c0c] p-4 rounded-xl border border-orange-900/30 text-center">
               <Calendar className="w-6 h-6 text-amber-500 mx-auto mb-1" />
-              <div className="text-2xl font-bold text-white font-serif italic">{district.establishedYear}</div>
+              <div className="text-2xl font-bold text-white font-serif italic">{district.establishedYear ?? '—'}</div>
               <div className="text-[10px] text-orange-200/50 uppercase tracking-widest font-bold">Established Year</div>
             </div>
           </div>
@@ -267,7 +287,10 @@ export const DistrictDetail: React.FC<DistrictDetailProps> = ({
         </div>
         <p className="text-slate-300 font-serif">{district.headquarters}</p>
         <p className="text-orange-200/60 font-serif">
-          For district championships, referee accreditation, or school affiliations in {district.name}, contact the District Secretary at <strong className="text-orange-400">{district.contactPhone}</strong> or email <strong className="text-orange-300">{district.email}</strong>.
+          For district championships, referee accreditation, or school affiliations in {district.name}, contact the District Secretary
+          {district.contactPhone && <> at <strong className="text-orange-400">{district.contactPhone}</strong></>}
+          {district.contactPhone && district.email ? ' or email ' : !district.contactPhone && district.email ? ' by email ' : ''}
+          {district.email && <strong className="text-orange-300">{district.email}</strong>}.
         </p>
       </div>
 

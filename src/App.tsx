@@ -15,6 +15,8 @@ import { CertificateVerifier } from './components/CertificateVerifier';
 import { Footer } from './components/Footer';
 import { Award, ShieldCheck, Users, Search } from 'lucide-react';
 
+const LEGACY_CHENNAI_MASTER_IDS = new Set(['chn-m1', 'chn-m2', 'chn-m3']);
+
 export default function App() {
   const [currentLang, setCurrentLang] = useState<Language>('en');
   const [activeTab, setActiveTab] = useState<string>('home');
@@ -26,7 +28,7 @@ export default function App() {
 
   const DISTRICT_STORAGE_KEY = 'tsc_districts';
   const DISTRICT_STORAGE_VERSION_KEY = 'tsc_districts_version';
-  const DISTRICT_STORAGE_VERSION = '2';
+  const DISTRICT_STORAGE_VERSION = '4';
 
   // Load districts from localStorage or default.
   // In development, ignore stale saved district data to reflect source changes immediately.
@@ -40,8 +42,29 @@ export default function App() {
 
       const saved = localStorage.getItem(DISTRICT_STORAGE_KEY);
       const savedVersion = localStorage.getItem(DISTRICT_STORAGE_VERSION_KEY);
-      if (saved && savedVersion === DISTRICT_STORAGE_VERSION) {
-        return JSON.parse(saved);
+      if (saved) {
+        const savedDistricts = JSON.parse(saved) as District[];
+        if (savedVersion === DISTRICT_STORAGE_VERSION) {
+          return savedDistricts;
+        }
+
+        return INITIAL_DISTRICTS.map((initialDistrict) => {
+          const savedDistrict = savedDistricts.find((district) => district.id === initialDistrict.id);
+          if (!savedDistrict) return initialDistrict;
+
+          const savedMasters = savedDistrict.masters.filter(
+            (master) => initialDistrict.id !== 'chennai' || !LEGACY_CHENNAI_MASTER_IDS.has(master.id)
+          );
+          const savedMasterIds = new Set(savedMasters.map((master) => master.id));
+          return {
+            ...initialDistrict,
+            ...savedDistrict,
+            masters: [
+              ...savedMasters,
+              ...initialDistrict.masters.filter((master) => !savedMasterIds.has(master.id))
+            ]
+          };
+        });
       }
     } catch (e) {
       console.error('Failed to load saved district data', e);
@@ -99,7 +122,7 @@ export default function App() {
   });
 
   return (
-    <div className="min-h-screen bg-[#faf9f5] text-slate-900 flex flex-col font-serif selection:bg-[#700000] selection:text-[#facc15]">
+    <div className="min-h-screen bg-[#edf7fc] text-[#17374a] flex flex-col font-sans selection:bg-[#1f5874] selection:text-[#f2c08c]">
       
       {/* Top Main Navigation Header */}
       <Header
@@ -114,7 +137,7 @@ export default function App() {
       />
 
       {/* Main Body Content Container */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-8 space-y-10">
+      <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-8 space-y-10 md:px-8 md:py-10">
         
         {/* VIEW 1: DISTRICT DETAIL VIEW (When a user clicks Chengalpattu, Chennai, etc.) */}
         {activeDistrict ? (

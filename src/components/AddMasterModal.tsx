@@ -202,7 +202,7 @@ export const AddMasterModal: React.FC<AddMasterModalProps> = ({
 
           <button
             type="submit"
-            className="w-full py-3 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold rounded-xl shadow-lg transition-all text-sm mt-4"
+            className="w-full py-3 bg-gradient-to-r from-sky-600 to-cyan-600 hover:from-sky-500 hover:to-cyan-500 text-white font-bold rounded-xl shadow-lg transition-all text-sm mt-4"
           >
             Submit & Save Master Profile
           </button>

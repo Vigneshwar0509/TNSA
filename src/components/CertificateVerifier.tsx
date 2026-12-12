@@ -9,8 +9,9 @@ interface CertificateVerifierProps {
 }
 
 export const CertificateVerifier: React.FC<CertificateVerifierProps> = ({ allMasters, currentLang }) => {
+  const verifiableMasters = allMasters.filter((master) => master.isVerified !== false);
   const [searchCode, setSearchCode] = useState<string>('');
-  const [searchedMaster, setSearchedMaster] = useState<Master | null>(allMasters[0] || null);
+  const [searchedMaster, setSearchedMaster] = useState<Master | null>(verifiableMasters[0] || null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const handleSearch = (e: React.FormEvent) => {
@@ -18,7 +19,7 @@ export const CertificateVerifier: React.FC<CertificateVerifierProps> = ({ allMas
     if (!searchCode.trim()) return;
 
     const term = searchCode.trim().toLowerCase();
-    const found = allMasters.find(
+    const found = verifiableMasters.find(
       (m) =>
         m.id.toLowerCase() === term ||
         m.phone.includes(term) ||
@@ -93,7 +94,7 @@ export const CertificateVerifier: React.FC<CertificateVerifierProps> = ({ allMas
           {/* Quick Select Sample Buttons */}
           <div className="pt-2 flex items-center gap-2 flex-wrap text-xs text-[#fef08a]">
             <span className="font-bold">Sample Codes:</span>
-            {allMasters.slice(0, 4).map((m) => (
+            {verifiableMasters.slice(0, 4).map((m) => (
               <button
                 key={m.id}
                 type="button"
@@ -188,9 +189,11 @@ export const CertificateVerifier: React.FC<CertificateVerifierProps> = ({ allMas
                 <h4 className="text-2xl font-black text-slate-900 uppercase italic tracking-tight">
                   {searchedMaster.name}
                 </h4>
-                <p className="text-sm font-bold text-[#800000] italic">
-                  {searchedMaster.nameTamil}
-                </p>
+                {searchedMaster.nameTamil && (
+                  <p className="text-sm font-bold text-[#800000] italic">
+                    {searchedMaster.nameTamil}
+                  </p>
+                )}
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs bg-slate-50 p-4 rounded-xl border border-slate-200">
